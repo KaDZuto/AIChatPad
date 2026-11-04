@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="spaceGlow" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#1A2138"/>
+      <stop offset="60%" stop-color="#131314"/>
+      <stop offset="100%" stop-color="#0E0E10"/>
+    </radialGradient>
+    <linearGradient id="geminiStar" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4E82EE"/>
+      <stop offset="35%" stop-color="#9B72CF"/>
+      <stop offset="70%" stop-color="#D96570"/>
+      <stop offset="100%" stop-color="#F2A359"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#spaceGlow)"/>
+  <!-- 4-point sparkle core -->
+  <path d="M 256,70 
+           C 256,172 294,210 396,210 
+           C 294,210 256,248 256,350 
+           C 256,248 218,210 116,210 
+           C 218,210 256,172 256,70 Z" 
+        fill="url(#geminiStar)"/>
+  <!-- Secondary soft blue companion sparkle -->
+  <path d="M 370,120 
+           C 370,155 385,170 420,170 
+           C 385,170 370,185 370,220 
+           C 370,185 355,170 320,170 
+           C 355,170 370,155 370,120 Z" 
+        fill="#5686F5" opacity="0.85"/>
+</svg>

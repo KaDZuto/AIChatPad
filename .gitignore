@@ -1,0 +1,10 @@
+build/
+Payload/
+*.ipa
+.DS_Store
+*.swp
+*~
+__pycache__/
+*.pyc
+.env
+.env*
