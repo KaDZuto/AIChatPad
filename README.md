@@ -83,4 +83,4 @@ You can configure the Proxy URL, Gemini Key, and OpenRouter Key directly in the 
 
 ## 📄 License
 
-MIT License.
+MITNC-1.0 (MIT + NO CLAUDE). See [LICENSE](LICENSE).
